@@ -1,8 +1,8 @@
 **summary**
 
 pyAudio
-1. > It can easily use Python to play and record audio on a variety of platforms
-1. > License : MIT License
+1. It can easily use Python to play and record audio on a variety of platforms
+1. License : MIT License
 
 [pyAudio](https://people.csail.mit.edu/hubert/pyaudio/)
 
